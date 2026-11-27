@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Lab3_StatePattern/Lab3_StatePattern.csproj" />
+  <Project Path="OrderProcessing.Core/OrderProcessing.Core.csproj" />
+  <Project Path="OrderProcessing.Tests/OrderProcessing.Tests.csproj" />
+</Solution>
